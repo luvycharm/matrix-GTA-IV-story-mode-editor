@@ -7,7 +7,7 @@ Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage)
 ## Run it
 Needs Python 3.10+ and curl, on the same home network as your console.
 
-- Windows: double-click `Matrix.exe` (opens in its own window), or `Start Matrix.bat` from source
+- Windows: run `Matrix-1.0.0-windows-x64-setup.exe`, then open Matrix (opens in its own window), or `Start Matrix.bat` from source
 - Mac / Linux: `sh start-matrix.sh`
 
 On the PS5, pick **Matrix Pairing** / **Matrix** in Data Transfer. Linux users need to allow ports 1004-1006.
@@ -19,8 +19,8 @@ On Windows, the first screen lets you choose PS5 or Xbox Series X|S (experimenta
 New name, logo and terminal theme. Opens in an app window (engine/window.py). Update checks come from this repository; money prompts removed.
 
 ## Releasing an update
-1. Raise `VERSION` in `engine/app.py` and build a new `Matrix.exe`.
-2. On GitHub: Releases, Draft a new release, tag it `v` plus that number (for example `v1.0.1`), attach `Matrix.exe`, publish.
+1. Raise `VERSION` in `engine/app.py` and build `Matrix-<version>-windows-x64-setup.exe` (script: `scripts/matrix-setup.nsi`).
+2. On GitHub: Releases, Draft a new release, tag it `v` plus that number (for example `v1.0.1`), attach the setup file, publish.
 
 ## Notes
 Your save and PSN account ID go to the GarlicSaves service for decryption. Keep backups; edits can break a save.
